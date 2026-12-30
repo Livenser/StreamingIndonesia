@@ -1,0 +1,13 @@
+/* StreamingIndo Adblock CSS - cinehub.top & vidy.st */
+#ad-banner-container,
+#acq0nv1,
+#register_modal,
+#homePopup,
+[id^="container-"],
+[class*="container-"],
+[class*="pl-"],
+[style*="--rdata:"] {
+  display: none !important;
+  pointer-events: none !important;
+  visibility: hidden !important;
+}

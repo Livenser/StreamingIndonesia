@@ -1,0 +1,30 @@
+/* StreamingIndo - Anti-Overlay & Ad Frame Guard (CSS) */
+iframe[src*="reffpa.com"],
+iframe[src*="congressonlineproject.org"],
+iframe[src*="viieuvkf.com"],
+iframe[src*="yellowishgather.com"],
+iframe[src*="shopee.co.id"],
+iframe[src*="doubleclick.net"],
+iframe[src*="googlesyndication.com"],
+iframe[src*="popads.net"],
+iframe[src*="propellerads.com"],
+a[href*="reffpa.com"],
+a[href*="congressonlineproject.org"],
+a[href*="viieuvkf.com"],
+a[href*="yellowishgather.com"] {
+  pointer-events: none !important;
+}
+
+/* Sembunyikan overlay iklan fixed yang bukan bagian dari player/kontrol */
+div[style*="position: fixed"][style*="z-index"]:not(#player):not(.player):not(:has(video)):not(:has(button)) {
+  display: none !important;
+  visibility: hidden !important;
+}
+
+/* Lindungi area kontrol video agar tetap bisa diklik */
+video,
+.controls,
+[data-si-protected="1"] {
+  position: relative;
+  z-index: 2;
+}

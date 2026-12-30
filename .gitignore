@@ -1,0 +1,9 @@
+src-tauri/target/
+target/
+adblock.css
+adblock.js
+icon.ico
+*.exe
+*.msi
+*.cer
+thumb.txt

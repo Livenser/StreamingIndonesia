@@ -1,0 +1,27 @@
+/* --------------------------------------------------------------------------
+   01. Pemblokiran Iklan Agresif untuk Seluruh Situs Streaming di WEB_LAIN
+       (Aktif via html.si-strict tanpa mengubah desain situs selain Sokuja/Rebahin)
+   -------------------------------------------------------------------------- */
+html:is(.si-strict, .si-on, .si-frame):not(.si-auth-page) :is(
+  iframe[src*="ads"]:not([src*="uploads"]):not([src*="downloads"]),
+  [id^="ad-"],
+  [class^="ad-"],
+  [class*=" ad-"],
+  .ads-top,
+  .social-home,
+  .top-content,
+  .announ,
+  [class*="announcement" i]
+):not([data-si-auth="1"]):not(#si-nav):not(#si-home):not(#si-modal):not(#si-watch):not(.si-watch-stage):not(.si-keep):not(.si-float):not(#si-global-switcher):not(#si-global-back) {
+  display: none !important;
+}
+
+/* Tambahan khusus UI target & iframe player target (hindari menyembunyikan hero .banner situs lain) */
+html:is(.si-on, .si-frame):not(.si-auth-page) :is(
+  .banner,
+  footer,
+  #footer,
+  .footer
+):not([data-si-auth="1"]):not(#si-nav):not(#si-home):not(#si-modal):not(#si-watch):not(.si-watch-stage):not(.si-keep):not(.si-float):not(#si-global-switcher):not(#si-global-back) {
+  display: none !important;
+}
