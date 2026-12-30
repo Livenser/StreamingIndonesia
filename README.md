@@ -3,7 +3,7 @@ Aplikasi desktop Windows yang membuka situs streaming dalam jendela sendiri.
 
 ## Unduh
 [Unduh installer StreamingIndo (.msi)](https://github.com/Livenser/StreamingIndonesia/releases/latest)
-## Yang ada di aplikasi
+## Yang ada di aplikasi 
 - Tampilan situs yang sudah diubah
 - Penyaring untuk sebagian iklan
 - Menu "StreamingLain" untuk pindah ke situs lain
@@ -31,3 +31,4 @@ Dibuat dengan [Pake](https://github.com/tw93/Pake) oleh
 
 StreamingIndo tidak berafiliasi dengan Pake maupun situs yang ditampilkan
 di dalamnya. Semua konten berasal dari situs tersebut.
+ 
