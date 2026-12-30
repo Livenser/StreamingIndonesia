@@ -1,5 +1,5 @@
 # StreamingIndonesia
-Aplikasi desktop Windows yang membuka situs streaming dalam jendela sendiri.
+Aplikasi desktop Windows yang membuka situs streaming dalam jendela sendiri. 
 
 ## Unduh
 [Unduh installer StreamingIndo (.msi)](https://github.com/Livenser/StreamingIndonesia/releases/latest)
