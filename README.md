@@ -1,35 +1,33 @@
-# StreamingIndonesia
-Aplikasi desktop Windows yang membuka situs streaming dalam jendela sendiri. 
+# StreamingIndo
+
+Aplikasi desktop Windows untuk menonton film, serial, dan anime dari beberapa situs dalam satu jendela.
 
 ## Unduh
-[Unduh installer StreamingIndo (.msi)](https://github.com/Livenser/StreamingIndonesia/releases/latest)
-## Yang ada di aplikasi 
-- Tampilan situs yang sudah diubah
-- Penyaring untuk sebagian iklan
-- Menu "StreamingLain" untuk pindah ke situs lain
+Versi terbaru ada di halaman [Releases](https://github.com/Livenser/StreamingIndonesia/releases/latest). Ambil file `.msi` dengan nomor versi tertinggi.
 
-## Kebutuhan
-- Windows 64-bit
-- Microsoft Edge WebView2
-- Koneksi internet
+## Cara pakai
+- Tombol **StreamingLain** di kanan bawah untuk pindah situs.
+- Di situs selain situs utama, tombol **StreamingUtama** di kiri bawah membawamu kembali.
+- Tekan `F1` untuk daftar bantuan.
 
-## Cara pasang
-1. Unduh file `.msi` dari halaman rilis.
-2. Buka file tersebut dan ikuti petunjuk installer.
-3. Jalankan StreamingIndo.
+## Riwayat versi
 
-Installer memakai sertifikat buatan sendiri, jadi Windows bisa menampilkan
-peringatan "Unknown Publisher".
+### v1.0.4
+- Memperbaiki poster CasaFlix dan halaman IDLIX yang kosong.
+- Pemblokir iklan dipisah per situs.
 
-## Pembaruan
-Saat dibuka, aplikasi mengecek nomor versi di GitHub. Kalau versimu sudah
-tidak didukung, kamu harus memasang versi terbaru untuk melanjutkan.
+### v1.0.3
+- Menambahkan sumber Anibi (anime) dan CineHub (film).
+- Mengganti Rebahin dengan CineHub.
+- Optimalisasi Veloflix dan perapian daftar bantuan.
+- Memperbaiki tombol `ESC` yang memundurkan halaman saat jendela pembaruan terbuka.
 
-## Kredit
-Dibuat dengan [Pake](https://github.com/tw93/Pake) oleh
-[tw93](https://github.com/tw93) dan para kontributornya.
+### v1.0.1
+- Penambahan fitur, peningkatan, dan perbaikan bug.
 
-StreamingIndo tidak berafiliasi dengan Pake maupun situs yang ditampilkan
-di dalamnya. Semua konten berasal dari situs tersebut.
- 
+### v1.0.0
+- Rilis awal.
 
+---
+
+Dikembangkan oleh Livenser.
