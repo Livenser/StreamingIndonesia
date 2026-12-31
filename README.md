@@ -8,6 +8,7 @@ Versi terbaru ada di halaman [Releases](https://github.com/Livenser/StreamingInd
 ## Cara pakai
 - Tombol **StreamingLain** di kanan bawah untuk pindah situs.
 - Di situs selain situs utama, tombol **StreamingUtama** di kiri bawah membawamu kembali.
+- Tekan `F5` Jika mengalami stuck saat menonton video.
 - Tekan `F1` untuk daftar bantuan.
 
 ## Riwayat versi
